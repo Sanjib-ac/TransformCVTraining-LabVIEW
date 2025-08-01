@@ -1,0 +1,5 @@
+train: D:/labviewTestTCVdll/TransformCVTraining-LabVIEW/MovingProductDS/train/images
+val: D:/labviewTestTCVdll/TransformCVTraining-LabVIEW/MovingProductDS/val/images
+test: D:/labviewTestTCVdll/TransformCVTraining-LabVIEW/MovingProductDS/test/images
+nc: 1
+names: ["t1"]
